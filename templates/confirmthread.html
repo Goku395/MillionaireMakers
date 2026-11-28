@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block body %}<h1>Confirm</h1>
+<p><b>{{ title }}</b> ({{ num_comments }} comments)</p>
+<p>Cutoff comment: {{ cutoff or "none" }}</p>
+<form method="post" action="{{ yes_action }}">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<input type="hidden" name="submission_id" value="{{ submission_id }}">
+<input type="hidden" name="cutoff_comment_id" value="{{ cutoff }}">
+<button type="submit">Start drawing</button> <a href="{{ no_link }}">Cancel</a></form>{% endblock %}

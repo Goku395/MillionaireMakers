@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block body %}<h1>Select thread</h1><p>Logged in as {{ username }}</p>
+<form method="get" action="{{ action }}">
+<table>{% for s in submissions %}
+<tr><td><input type="radio" name="submission_id" value="{{ s.id }}" required></td>
+<td>{{ s.title }}</td><td>{{ s.num_comments }} comments</td></tr>{% endfor %}</table>
+<p>Cutoff comment id (optional, last valid entry): <input name="cutoff_comment_id"></p>
+<button type="submit">Continue</button></form>{% endblock %}
