@@ -15,7 +15,7 @@ REDDIT_REDIRECT_URI = 'http://127.0.0.1:65010/authorize_callback'
 
 # User agent value submitted to Reddit
 # Should be unique for each client
-REDDIT_USER_AGENT = 'python:millionairemakers-drawing:v2 (by /u/YOUR_USERNAME)'
+REDDIT_USER_AGENT = 'MillionaireMakers Drawing Service v2. \n See /r/millionairemakers \n Contact /u/minlite for concerns.'
 
 # Dropbox application credentials used for uploading files
 DROPBOX_ACCESS_TOKEN = ''
