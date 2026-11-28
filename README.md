@@ -1,7 +1,7 @@
 # MillionaireMakers
-Updated version of https://github.com/Goku395/millionairemakers
+Updated version of https://github.com/millionairemakers/millionairemakers.git
 # Installation
-1. Clone repo ```git clone https://github.com/MillionaireMakers/MillionaireMakers.git```
+1. Clone repo ```git clone https://github.com/Goku395/MillionaireMakers.git```
 2. Install dependencies ```pip install -r requirements.txt```
 3. Copy ```configuration_default.py``` into ```configuration.py```
 4. Enter required credentials into ```configuration.py```
