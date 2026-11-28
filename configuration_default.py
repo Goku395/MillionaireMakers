@@ -8,24 +8,28 @@ BASIC_AUTH_PASSWORD = ''
 # Secret for Flask sessions. Generate one: python3 -c "import secrets; print(secrets.token_hex(32))"
 SECRET_KEY = ''
 
-# Reddit "web app" credentials (https://www.reddit.com/prefs/apps)
+# Reddit application credentials used for oAuth
 REDDIT_CLIENT_ID = ''
 REDDIT_CLIENT_SECRET = ''
 REDDIT_REDIRECT_URI = 'http://127.0.0.1:65010/authorize_callback'
 
-# Must be unique, e.g. "python:mm-drawing:v2 (by /u/yourname)"
+# User agent value submitted to Reddit
+# Should be unique for each client
 REDDIT_USER_AGENT = 'python:millionairemakers-drawing:v2 (by /u/YOUR_USERNAME)'
 
-# Optional: Dropbox (API v2) token to upload the entry list. Leave '' to skip.
+# Dropbox application credentials used for uploading files
 DROPBOX_ACCESS_TOKEN = ''
 
-# Limit who can run a draw
+# When enabled, limits moderation to one user
 LIMIT_MODERATION = False
+# Username allowed to moderate drawings (used with LIMIT_MODERATION set to True)
 MODERATOR_USERNAME = ''
 
-# Winner block = the Nth NEW Bitcoin block after the draw starts (~10 min each)
+# Winner block
+# Each block ~ 10 minutes
 WINNER_BLOCK = 3
-# Extra blocks to wait on top of the winner block before reading its hash
+# Number of confirmation blocks
+# Each block ~ 10 minutes
 CONFIRMATION_BLOCKS = 3
 
 # Esplora-compatible block API (blockstream.info or mempool.space/api)
@@ -33,14 +37,18 @@ BLOCK_API_URL = 'https://blockstream.info/api'
 # Seconds between polls / retries
 POLL_INTERVAL = 30
 
-# Moderator backend
+# Web server host
 WEB_SERVER_HOST = '127.0.0.1'
+# Web server port
 WEB_SERVER_PORT = 65010
 
 # Public read-only log page
 PUBLIC_LOG_HOST = '0.0.0.0'
 PUBLIC_LOG_PORT = 8080
 
+# Debug mode
 DEBUG = False
+# Log file name
 LOG_FILE_NAME = 'webserver.log'
+# Log cache lifetime in seconds
 LOG_CACHE_LIFETIME = 30
