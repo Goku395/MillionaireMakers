@@ -1,5 +1,5 @@
 # MillionaireMakers
-Updated version of https://github.com/millionairemakers/millionairemakers
+Updated version of https://github.com/Goku395/millionairemakers
 # Installation
 1. Clone repo ```git clone https://github.com/MillionaireMakers/MillionaireMakers.git```
 2. Install dependencies ```pip install -r requirements.txt```
