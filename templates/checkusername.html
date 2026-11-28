@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block body %}<h1>Wrong account</h1>
+<p>You are logged in as <b>{{ username }}</b>, but only <b>{{ moderator }}</b> may run drawings.</p>
+<p><a href="{{ auth_link }}">Log in again</a></p>{% endblock %}
